@@ -1,0 +1,345 @@
+/* === Navbar === */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #731A57;
+    color: #fff;
+    padding: 0 2vw;
+    height: 60px;
+    font-family: 'Georgia', serif;
+}
+.nav-left {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+nav ul {
+    display: flex;
+    gap: 2vw;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.2s;
+}
+nav ul li a:hover {
+    color: #E2A2C7;
+}
+
+/* === Main Page Layout === */
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #fae2f4;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+main {
+    position: relative;
+    min-height: 100vh;
+}
+.page {
+    display: none;
+    animation: fadeIn 0.7s;
+    position: relative;
+    min-height: 80vh;
+    padding: 2vw 4vw 3vw 4vw;
+}
+.page.show {
+    display: block;
+}
+
+.circle-left {
+    position: absolute;
+    left: -5vw;
+    top: 15vh;
+    width: 180px;
+    height: 180px;
+    background: #e2a2c7;
+    border-radius: 50%;
+    z-index: 1;
+}
+.circle-right {
+    position: absolute;
+    right: 6vw;
+    top: 10vh;
+    width: 410px;
+    height: 410px;
+    background: #f3c7e8;
+    border-radius: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#profile-photo {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 6px 30px #731a5790;
+    border: 6px solid #fff;
+    background: #fff;
+}
+
+#about-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 6px 30px #731a5790;
+    border: 6px solid #fff;
+    background: #fff;
+}
+
+.home-content {
+    position: relative;
+    z-index: 3;
+    margin-left: 6vw;
+    margin-top: 5vw;
+}
+h1 {
+    font-size: 2.8em;
+    font-weight: bold;
+    color: #231225;
+    margin-bottom: 0.3em;
+}
+h2 {
+    font-size: 2.5em;
+    font-weight: 400;
+    font-family: 'Italianno', cursive;
+    color: #731A57;
+    margin-bottom: 0.4em;
+}
+blockquote {
+    font-size: 1.1em;
+    color: #731A57;
+    background: #fff5fb;
+    padding: 1em;
+    border-radius: 10px;
+    margin-bottom: 1em;
+    max-width: 600px;
+    box-shadow: 0 4px 15px #731a5715;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+}
+button {
+    background: #731A57;
+    color: #fff;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 25px;
+    font-size: 1em;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 1em;
+    transition: background 0.2s;
+}
+button:hover {
+    background: #E2A2C7;
+    color: #731A57;
+}
+
+/* === About Me === */
+.about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 3vw;
+    margin: 2vw 0;
+}
+.about-desc {
+    background: #fff;
+    border-radius: 12px;
+    padding: 2em;
+    font-size: 1.15em;
+    color: #731A57;
+    box-shadow: 0 4px 30px #731a5715;
+    max-width: 550px;
+}
+.about-photo img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #fff;
+    box-shadow: 0 6px 30px #731a5790;
+    background: #fff;
+}
+
+/* === Education === */
+.education-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    margin: 2vw 0;
+    max-width: 600px;
+}
+.timeline-item {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.5em 2em;
+    color: #231225;
+    box-shadow: 0 4px 15px #731a5710;
+    font-size: 1.15em;
+    font-weight: 500;
+}
+
+/* === My Experience === */
+.experience-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2vw;
+    margin: 2vw 0;
+}
+.exp-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 1.5em 2em;
+    color: #4C2885;
+    box-shadow: 0 4px 15px #731a5710;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+/* === My Project === */
+.project-desc {
+    font-size: 1.2em;
+    color: #731A57;
+    margin-bottom: 2vw;
+}
+.project-list {
+    display: flex;
+    gap: 2vw;
+    flex-wrap: wrap;
+}
+.project-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #731a5710;
+    width: 260px;
+    padding: 1.5em 1em 1em 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 350px;
+}
+.project-photo {
+    width: 180px;
+    height: 140px;
+    object-fit: cover;
+    background: #231225;
+    border-radius: 10px;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 8px #731a5715;
+}
+.project-title {
+    color: #731A57;
+    font-size: 1.1em;
+    margin-bottom: 0.4em;
+    font-style: italic;
+}
+.project-status {
+    color: #731A57;
+    font-size: 1em;
+}
+
+/* === Contact Me + Footer === */
+footer {
+    background: #731A57;
+    color: #fff;
+    padding: 2vw 0 1vw 0;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+    margin-top: 4vw;
+}
+.contact-section {
+    font-size: 1.25em;
+    margin-bottom: 1vw;
+}
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 4vw;
+    margin-top: 1vw;
+}
+.contact-link {
+    font-weight: bold;
+    font-size: 1.3em;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+.contact-link:hover {
+    color: #E2A2C7;
+}
+.created-by {
+    font-size: 1em;
+    margin-top: 1vw;
+}
+
+/* Thank You Section */
+.thankyou-section {
+    text-align: center;
+    margin: 8vw 0 5vw 0;
+}
+.thankyou-section h2 {
+    font-family: 'Italianno', cursive;
+    font-size: 4em;
+    font-size: 5em;
+    color: #731A57;
+    margin-bottom: 0.5em;
+}
+.thankyou-section hr {
+    border: none;
+    border-top: 3px solid #731A57;
+    width: 40%;
+    margin: 0.7em auto 0.7em auto;
+}
+.thankyou-section div {
+    font-size: 1.2em;
+    color: #731A57;
+    margin-bottom: 1em;
+}
+
+/* === Animation Slide-In === */
+.slide-in {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+.slide-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* === Fade In Effect === */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* === Responsive === */
+@media (max-width: 900px) {
+    .about-wrapper, .project-list, .experience-list {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+        gap: 2vw;
+        align-items: flex-start;
+    }
+    .circle-right {
+        width: 200px;
+        height: 200px;
+        right: 3vw;
+    }
+    .home-content {
+        margin-left: 0;
+    }
+}
+
+.nav-left {
+    font-style: "";
+}
